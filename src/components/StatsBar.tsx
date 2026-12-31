@@ -77,7 +77,7 @@ export function StatsBar() {
       className="bg-[#141414] border-y border-[#C8A96E]/20"
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8 py-10 sm:py-12">
-        <div className="grid grid-cols-2 lg:grid-cols-4 divide-y divide-[#C8A96E]/10 lg:divide-y-0 lg:divide-x">
+        <div className="grid grid-cols-1 sm:grid-cols-3 divide-y divide-[#C8A96E]/10 sm:divide-y-0 sm:divide-x">
           {STATS.map((item) => (
             <AnimatedStat key={item.label} item={item} active={started} />
           ))}

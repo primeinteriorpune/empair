@@ -14,7 +14,7 @@ export function Process() {
           </h2>
           <p className="text-sm sm:text-base text-[#B0B0B0] leading-relaxed">
             A transparent five-stage workflow from initial site consultation to
-            complimentary installation and warranty handover.
+            free delivery, installation, and final handover.
           </p>
         </Reveal>
 

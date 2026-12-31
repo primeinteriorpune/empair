@@ -81,8 +81,8 @@ export function Hero({onConsultationClick}: HeroProps) {
 
         <p className="text-sm sm:text-base text-[#D0D0D0] max-w-xl mx-auto leading-relaxed mb-10">
           Bespoke residential interiors, modular kitchens, and handcrafted
-          customised furniture — delivered and installed free with a 5-year
-          warranty.
+          customised furniture across {CONTACT_INFO.serviceAreas} — with free
+          delivery and hassle-free installation.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

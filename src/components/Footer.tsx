@@ -1,4 +1,4 @@
-import {Facebook, Instagram, Mail, Phone, Youtube} from 'lucide-react';
+import {Facebook, Instagram, Mail, MapPin, Phone, Youtube} from 'lucide-react';
 import {CONTACT_INFO, LOGO_IMAGE, SERVICES} from '../data/empireData';
 
 const QUICK_LINKS = [
@@ -50,8 +50,8 @@ export function Footer() {
             </p>
             <p className="text-sm text-[#B0B0B0] leading-relaxed mb-6">
               Bespoke residential and commercial interiors, modular kitchens,
-              and handcrafted customised furniture delivered free with a 5-year
-              warranty.
+              and handcrafted customised furniture with free delivery and
+              installation.
             </p>
             <div className="flex items-center gap-3">
               {SOCIAL_LINKS.map((social) => {
@@ -131,6 +131,10 @@ export function Footer() {
                   <span>{CONTACT_INFO.email}</span>
                 </a>
               </li>
+              <li className="inline-flex items-start gap-3 text-sm text-[#D0D0D0]">
+                <MapPin className="w-4 h-4 text-[#C8A96E] shrink-0 mt-0.5" />
+                <span>{CONTACT_INFO.serviceAreas}</span>
+              </li>
               <li className="text-sm text-[#9E9E9E]">{CONTACT_INFO.hours}</li>
             </ul>
           </div>
@@ -139,7 +143,7 @@ export function Footer() {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-[#9E9E9E]">
           <p>&copy; 2025 Empire Interior. All rights reserved.</p>
           <p className="text-[#C8A96E]/80">
-            Free Delivery · Free Installation · 5-Year Warranty
+            Free Delivery · Free Installation · Customised Furniture
           </p>
         </div>
       </div>

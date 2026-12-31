@@ -4,6 +4,7 @@ import {
   Clock,
   Instagram,
   Mail,
+  MapPin,
   MessageCircle,
   Phone,
   Send,
@@ -399,6 +400,20 @@ export function Contact({selectedServicePreset}: ContactProps) {
                       <p className="text-xs text-[#9E9E9E] mb-1">Available</p>
                       <p className="text-base font-medium text-white">
                         {CONTACT_INFO.hours}
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-4 pb-5 border-b border-white/10">
+                    <div className="w-11 h-11 rounded-sm bg-[#C8A96E]/12 border border-[#C8A96E]/35 flex items-center justify-center text-[#C8A96E] shrink-0">
+                      <MapPin className="w-5 h-5" strokeWidth={1.6} />
+                    </div>
+                    <div>
+                      <p className="text-xs text-[#9E9E9E] mb-1">
+                        Service Locations
+                      </p>
+                      <p className="text-base font-medium text-white">
+                        {CONTACT_INFO.serviceAreas}
                       </p>
                     </div>
                   </div>

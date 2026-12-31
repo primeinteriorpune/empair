@@ -50,7 +50,7 @@ export function About({onConsultationClick}: AboutProps) {
                   </p>
                 </div>
                 <span className="font-serif text-2xl text-[#C8A96E] tabular-nums">
-                  5 Yrs
+                  8 Yrs
                 </span>
               </div>
             </div>
@@ -69,8 +69,8 @@ export function About({onConsultationClick}: AboutProps) {
               spaces should feel effortless to live in and enduringly refined.
             </p>
             <p className="text-[#B0B0B0] text-sm sm:text-base leading-relaxed mb-8">
-              Over the past 5 years, our designers, engineers, and master
-              carpenters have completed 500+ residences, modular kitchens,
+              Over the past 8 years, our designers, engineers, and master
+              carpenters have completed 100+ residences, modular kitchens,
               wardrobes, and executive offices. Every piece is proportioned to
               your exact floor plan — never pulled from a generic warehouse.
             </p>

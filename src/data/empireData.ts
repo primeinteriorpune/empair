@@ -9,6 +9,7 @@ export const CONTACT_INFO = {
   instagramHandle: '@empire__interior',
   instagramHref:
     'https://www.instagram.com/empire__interior?knvt=MW43bXkwbzRnb3M3Nw%3D%3D&utm_source=qr',
+  serviceAreas: 'Delhi, NCR, Gurugram, Noida',
   hours: 'Mon–Sat, 9 AM – 8 PM',
 };
 
@@ -29,28 +30,22 @@ export interface StatItem {
 
 export const STATS: StatItem[] = [
   {
-    value: 500,
+    value: 100,
     suffix: '+',
     label: 'Projects Completed',
     context: 'Residences & workspaces delivered',
   },
   {
-    value: 300,
+    value: 99,
     suffix: '+',
     label: 'Happy Clients',
     context: 'Homeowners & commercial brands',
   },
   {
-    value: 5,
+    value: 8,
     suffix: ' Years',
     label: 'Experience',
     context: 'Dedicated interior craftsmanship',
-  },
-  {
-    value: 5,
-    suffix: '-Year',
-    label: 'Warranty',
-    context: 'On furniture & modular fittings',
   },
 ];
 
@@ -59,7 +54,7 @@ export interface FeatureItem {
   title: string;
   description: string;
   detail: string;
-  icon: 'truck' | 'sofa' | 'wrench' | 'shield';
+  icon: 'truck' | 'sofa' | 'wrench';
 }
 
 export const FEATURES: FeatureItem[] = [
@@ -83,13 +78,6 @@ export const FEATURES: FeatureItem[] = [
     description: 'Hassle-free setup!',
     detail: 'Our in-house carpenters and site supervisors handle assembly, alignment, lighting checks, and final polish.',
     icon: 'wrench',
-  },
-  {
-    id: 'warranty',
-    title: '5-Year Warranty',
-    description: 'Quality you can trust!',
-    detail: 'Comprehensive coverage on core carpentry, joinery, hinges, and modular cabinetry for complete peace of mind.',
-    icon: 'shield',
   },
 ];
 
@@ -146,7 +134,7 @@ export const SERVICES: ServiceItem[] = [
     shortDesc:
       'Precision-built handleless kitchens with stone waterfall islands, smart corner units, and soft-close hardware.',
     fullDesc:
-      'Engineered for daily cooking comfort and showroom beauty, our modular kitchens combine moisture-resistant boards, quartz or marble counters, and European hardware backed by a 5-year warranty.',
+      'Engineered for daily cooking comfort and showroom beauty, our modular kitchens combine moisture-resistant boards, quartz or marble counters, and precision European hardware.',
     deliverables: [
       'Ergonomic L, U, parallel, or island layouts',
       'Water-resistant carcasses & PU/acrylic shutters',
@@ -242,6 +230,51 @@ export interface PortfolioItem {
 }
 
 export const PORTFOLIO_ITEMS: PortfolioItem[] = [
+  {
+    id: 'concept-shiva-lounge-mandir',
+    title: 'Shiva-Parvati Lounge & Pichwai Mandir Concept',
+    category: 'Living Room',
+    location: 'Delhi NCR',
+    area: '3D Design Render',
+    year: '2026',
+    description:
+      'Bespoke living room concept pairing the illuminated Shiva-Parvati wall relief, espresso leather sofa, nesting marble-and-gold coffee tables, sculptural wave chandelier, and a custom Pichwai-motif pooja cabinet with cane shutters.',
+    image:
+      '/assets/aistudio/WhatsApp_Image_2026-12-26_at_5.30.24_PM_fc7176a6.jpeg',
+    imageAlt:
+      '3D interior design render of a living room featuring a Shiva-Parvati feature wall, brown leather sofa, nesting gold coffee tables, and Pichwai-art mandir unit',
+    orientation: 'landscape',
+  },
+  {
+    id: 'concept-marble-fireplace-tv',
+    title: 'Marble Fireplace Media Wall Concept',
+    category: 'Living Room',
+    location: 'Delhi NCR',
+    area: '3D Design Render',
+    year: '2026',
+    description:
+      'Gold-veined white marble TV wall with curved edges, recessed linear fireplace, floating taupe storage console, warm backlit vertical display shelves, and seamless sightline into the dining suite.',
+    image:
+      '/assets/aistudio/WhatsApp_Image_2026-12-26_at_5.30.24_PM_e7217d7e.jpeg',
+    imageAlt:
+      '3D interior design render of a gold-veined marble TV wall with recessed fireplace, backlit shelving, and view into the dining room',
+    orientation: 'landscape',
+  },
+  {
+    id: 'concept-mirror-dining-suite',
+    title: 'Sculpted Ceiling & Mirror Dining Concept',
+    category: 'Dining',
+    location: 'Delhi NCR',
+    area: '3D Design Render',
+    year: '2026',
+    description:
+      'Contemporary dining concept showcasing a diamond mirror and wood-grain accent wall, sculptural organic ceiling relief, dark marble dining table with curved cream chairs, and tinted glass crockery storage.',
+    image:
+      '/assets/aistudio/WhatsApp_Image_2026-12-26_at_5.30.24_PM_ec748131.jpeg',
+    imageAlt:
+      '3D interior design render of a luxury dining area with geometric mirror wall, sculpted circular ceiling, curved cream chairs, and glass crockery unit',
+    orientation: 'landscape',
+  },
   {
     id: 'champagne-display-bedroom',
     title: 'Glossy Champagne Bedroom & Display Wardrobe',
@@ -498,7 +531,7 @@ export const PROCESS_STEPS: ProcessStep[] = [
     step: '05',
     title: 'Delivery & Installation',
     description:
-      'Enjoy free doorstep delivery, hassle-free installation by our experts, and a 5-year warranty handover.',
+      'Enjoy free doorstep delivery, hassle-free installation by our experts, and a spotless final handover.',
   },
 ];
 
@@ -528,7 +561,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     project: 'Modular Kitchen & Wardrobes',
     rating: 5,
     quote:
-      'The marble island kitchen and walk-in wardrobe exceeded every 3D render they showed us. Every soft-close drawer feels solid, and the 5-year warranty gave our family real confidence to invest.',
+      'The marble island kitchen and walk-in wardrobe exceeded every 3D render they showed us. Every soft-close drawer feels solid, and the finishing quality gave our family real confidence to invest.',
   },
   {
     id: 'a-deshmukh',

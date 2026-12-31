@@ -1,4 +1,4 @@
-import {ShieldCheck, Sofa, Truck, Wrench} from 'lucide-react';
+import {Sofa, Truck, Wrench} from 'lucide-react';
 import {FEATURES, type FeatureItem} from '../data/empireData';
 import {Reveal} from './Reveal';
 
@@ -11,8 +11,6 @@ function FeatureIcon({icon}: {icon: FeatureItem['icon']}) {
       return <Sofa className={className} strokeWidth={1.6} />;
     case 'wrench':
       return <Wrench className={className} strokeWidth={1.6} />;
-    case 'shield':
-      return <ShieldCheck className={className} strokeWidth={1.6} />;
   }
 }
 
@@ -33,7 +31,7 @@ export function Features() {
           </p>
         </Reveal>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {FEATURES.map((feature, idx) => (
             <Reveal key={feature.id} delayMs={idx * 70}>
               <div className="luxury-card h-full p-7 rounded-sm flex flex-col">
